@@ -45,19 +45,19 @@ Computer Science undergraduate (Binus University, Global Class) and fullstack de
 
 *Ordered within each category by employability — most in-demand / differentiating first.*
 
-**Languages:** Python, TypeScript, JavaScript, Go, Java, C#, SQL, PHP, HTML5, CSS3, VB.NET, T-SQL, C
+**Languages:** Python, TypeScript, JavaScript, Go, Rust, Java, C#, SQL, PHP, HTML5, CSS3, VB.NET, T-SQL, C
 
-**Frontend:** Next.js, React, Redux / Redux Toolkit, Tailwind CSS, Material UI (MUI), Vue.js, Bootstrap (incl. v5), Framer Motion, Zod, Figma, Lucide React, DevExpress, Blade Templates, jQuery, DataTables.net, Flatpickr, Lodash, Moment.js
+**Frontend:** Next.js, React, Redux / Redux Toolkit, Tailwind CSS, Material UI (MUI), Vue.js, Bootstrap (incl. v5), Framer Motion, D3.js, TopoJSON, Zod, Figma, Lucide React, DevExpress, Blade Templates, jQuery, DataTables.net, Flatpickr, Lodash, Moment.js
 
 **Backend & APIs:** ASP.NET Core / .NET Core (.NET 8+), Node.js, Express, Auth.js (Google OAuth), GitHub GraphQL API & webhooks, ASP.NET Web API, Laravel, Flask, SignalR / WebSockets (real-time bi-directional messaging), ASP.NET Web Forms, ADO.NET, Google Maps API
 
-**Databases & ORMs:** PostgreSQL, SQL Server, MySQL, Supabase, Dapper (Micro-ORM), Drizzle ORM, SQLAlchemy, Firebase
+**Databases & ORMs:** PostgreSQL, Redis, SQL Server, MySQL, Supabase, Dapper (Micro-ORM), Drizzle ORM, SQLAlchemy, Firebase
 
 **Mobile:** Expo, React Native, Expo Router, TanStack Query, Zustand, NativeWind, react-native-mmkv (offline-first local storage), WidgetKit (native iOS widgets) — *secondary to web fullstack/data science focus*
 
 **AI, Machine Learning & Data Science:** LangChain, HuggingFace (incl. all-MiniLM-L6-v2 embeddings), FAISS, TensorFlow, Scikit-learn, XGBoost, SHAP (SHapley Additive exPlanations), OpenCV, MediaPipe, GRU (Gated Recurrent Unit), Optuna, Pandas, NumPy, Matplotlib, Plotly, Streamlit, FastF1
 
-**DevOps & Tooling:** Docker, Docker Compose, Git/GitHub, Nginx, Caddy, Vite, Vercel
+**DevOps & Tooling:** Docker, Docker Compose, Git/GitHub, Nginx, Caddy, Vite, Vercel, Prometheus, Grafana, OpenTelemetry, Jaeger, k6, Playwright, cargo-fuzz, cargo-deny, mdBook, SBOM/SLSA supply-chain tooling (SPDX, CycloneDX, SARIF)
 
 **Concepts & Practices:** RAG (Retrieval-Augmented Generation) pipeline design, Explainable AI (XAI), vector embeddings & semantic search, distributed transaction management (`TransactionScope`), double-entry accounting / General Ledger systems, token-based authentication, real-time computer vision, geofencing & geospatial distance calculation (Haversine formula), predictive maintenance & time-series forecasting, Repository Pattern, Unit of Work pattern, Service-Repository pattern, domain-driven repository interfaces, API-first / decoupled SPA architecture, MVC architecture, monolithic / code-behind & session-state architecture, primary constructors (modern C#), i18n/localization, Agile/Scrum team leadership, Warehouse Management System (WMS) domain expertise
 
@@ -86,8 +86,23 @@ Backend engineer on the **Project Portfolio Dashboard (PPD)**, an internal web a
 **Oct 2025 – Present**
 - Spearheaded development of high-performance landing pages for diverse clients using Next.js
 - Translated business requirements into modern, scalable frontend code
+- Nexus projects (confirmed by you): **Asia Trading Export** and **Hammouda Charcoal** (live B2B sites for Indonesian charcoal exporters, deep dives below), **Maravellante** (Featured Project #10), and the agency's own site, nexdevsoftware.com (Next.js 14 App Router, Framer Motion scroll animations, mobile-first design system; source: github.com/NichoHo/nexus-agency)
 
-*Tech: Next.js, Tailwind CSS, React*
+*Tech: Next.js, React, TypeScript, Tailwind CSS, Framer Motion, D3.js, TopoJSON; plain HTML/CSS/JavaScript for Maravellante*
+
+**Project deep dive: Asia Trading Export**
+A B2B site connecting Indonesian charcoal producers with global markets, built for lead generation and trust with international buyers.
+- *Links:* [Live](https://www.asiatradingexport.com/) · [Source](https://github.com/NichoHo/asia-trading-export)
+- *Role:* Lead Developer; wrote over 90% of the codebase, from concept to launch.
+- *Features:* interactive globe of export routes and partner locations (D3.js + TopoJSON, rendered client side), product catalog with detailed specs (coconut briquettes, hardwood, shisha charcoal), logistics services, contact and inquiry lead funnels, responsive mobile-first and accessible UI, performance-optimized on the Next.js App Router.
+- *Tech:* Next.js, TypeScript, React, D3.js, TopoJSON, Tailwind CSS, Framer Motion
+
+**Project deep dive: Hammouda Charcoal**
+A multi-page corporate site for a charcoal manufacturer, the company's main channel for B2B buyers in the Middle East and other export markets: manufacturing process, client portfolio and product specifications.
+- *Links:* [Live](https://www.hammoudacharcoal.com/) · [Source](https://github.com/NichoHo/coco-hamooda)
+- *Role:* Lead Developer; wrote most of the code.
+- *Features:* multi-page routing (About, Clients, Contact), dynamic image gallery grid with responsive masonry layouts, client location visualization, SEO-optimized content structure, direct WhatsApp and inquiry integration.
+- *Tech:* Next.js, TypeScript, React, Tailwind CSS, Framer Motion, PostCSS
 
 ### Full Stack Developer (Part-time) — Galva Group
 **Apr 2024 – July 2026**
@@ -380,7 +395,9 @@ An offline-first task and habit tracking app for iOS/Android, built with Expo/Re
 ### 10. Maravellante — *Frontend Engineering & Design Systems*
 A gallery-style portfolio site for a fictional contemporary painter, built to demonstrate interaction-level frontend craft — a floating pill navigation with a pointer-tracked sliding indicator, magnetic buttons, 3D tilt on artwork cards, and a full light/dark design system — in dependency-free HTML/CSS/JS.
 
-**Links:** [Live](https://maravellante.vercel.app) · [Source](https://github.com/NichoHo/maravellante)
+**Links:** [Live](https://maravellante.vercel.app) · [Source](https://github.com/NichoHo/maravellante) *(repo is private as of 2026-11-16; link the live site in applications)*
+
+**Context:** A Nexus Software Agency project (see the Nexus entry under Work Experience). On a CV, list it under the Nexus role rather than as a personal project.
 
 **Overview:** A 5-page static site (home, work catalogue with grid/list views, individual work pages, about, contact) for "Mara Vellante," a fictional painter — content, imagery, and copy all originated for the project. Deliberately built with zero build step and zero npm dependencies instead of a framework, since a static portfolio doesn't need one; the constraint pushed the interaction work into hand-written, performance-conscious vanilla JS rather than a library.
 
@@ -399,6 +416,160 @@ A gallery-style portfolio site for a fictional contemporary painter, built to de
 **Architecture:** No framework, no bundler, no dependencies — plain HTML per page sharing two files (`site.css`, `site.js`) plus a single JS array (`data.js`) as the content source for the work catalogue, so adding a painting is a one-object edit that appears across the home page, catalogue, and detail-page routing automatically.
 
 > **Note:** A design/frontend showcase rather than a fullstack build — no backend, no CMS; the contact form validates client-side but isn't wired to a real mail endpoint. Included for breadth: demonstrates production-grade interaction/motion engineering, accessibility discipline, and the judgment to pick a zero-dependency stack when a framework would have been overhead — a different register from the backend/systems depth of the Agora/Switch entries.
+
+---
+
+### 11. Crossdock: *Warehouse Systems, Concurrency & Event-Driven Backend*
+A warehouse management platform built around one rule: the number in the system must equal the number on the shelf. Stock is conserved, every position can be rebuilt from an immutable movement log, and reservations are decided under row locks. It comes with a supervisor console, an offline-capable scanner app for floor operators, signed webhook delivery, cycle counting with classified variances, and cash-on-delivery settlement.
+
+**Links:** [Source](https://github.com/NichoHo/Crossdock) *(live demo pending deployment)*
+
+**Overview:** Targets the four ways real warehouse systems drift: double allocation, phantom stock, unreconcilable counts, and silent settlement breaks. **Stock:** every movement debits one location and credits another (virtual locations stand for the outside world), so the signed sum across all movements is always zero, and cached positions are a projection that a test rebuilds from the log and compares. **Reservations:** decided by the database under lock, so 50 concurrent attempts on one unit produce exactly one winner. **Counting:** a blind count is compared with stock that kept moving while the operator counted, and each difference is classified (timing, miscount, damaged, shrinkage, found) before any adjustment can post. **Settlement:** a rejected cash-on-delivery parcel is joined to the courier's remittance file and to the physical return, so money and stock cannot drift apart unnoticed.
+
+**Role: Full Stack Developer (solo build):** Designed and built the entire system end to end: the Go API and CLI, the PostgreSQL schema and migrations, the Next.js floor console and scanner PWA, the webhook delivery pipeline on Redpanda, the Python slotting optimiser, the deployment (Caddy, Prometheus, Grafana, Jaeger), the synthetic-operator and load tests, the docs book, and the security hardening pass.
+
+**Key Features:**
+- Immutable, double-entry movement log: a database rule blocks any `UPDATE` or `DELETE` on movements, and positions are a rebuildable projection
+- Allocation and wave release under row locks, with nearest-neighbour plus 2-opt pick routing and exact, retry-safe release on cancel
+- Offline-first scanner PWA (IndexedDB queue): queued commands sync idempotently when signal returns, and conflicts are rejected with a stated reason instead of silently applied
+- Signed webhook delivery over Redpanda: HMAC-SHA256 signatures with secret rotation overlap, per-shipment ordering, exponential backoff with full jitter, circuit-breaking pause, dead-letter queue with replay, traceparent propagation
+- Cycle counting with variance classification driven by PostgreSQL snapshots recorded at count start and end (not sequence numbers, because a transaction takes its sequence number before it commits)
+- Three-way inbound reconciliation (supplier ASN vs scanned vs put away) and an ageing workbench for variances and breaks
+- Returns and cash on delivery: delivery outcomes, return authorisations, courier terms, remittance-file matching (short-remitted, unremitted, remitted-for-rejected, duplicate, unknown shipment)
+- Slotting: an OR-tools CP-SAT job proposes moves, and the platform itself replays historical pick waves to measure the saving before a proposal can be accepted
+- Single-host production deployment (Caddy TLS, only the proxy publishes ports), 6-hourly backups with a restore drill, rate limits, script-nonce CSP, log redaction, and a lint test against string-built SQL
+
+**Invariant & correctness test suite:** seven build-breaking invariants (conservation, position identity, projection fidelity, reservation bound, release exactness, movement immutability, task-movement coupling), and every workflow test ends by running the invariant checker so a test that leaves the database inconsistent fails. Backed by race-detector concurrency tests, property-based tests (`rapid`), Vitest tests for scan rules and the offline queue, Playwright end-to-end flows (scanner cycle, offline pick, count and recount, return and remittance, webhook trace), and a docs check that verifies webhook-signature snippets in Node, Python and Go against a published test vector.
+
+**Load results (honest):** On one Windows laptop with everything co-located: a 1,000-order allocation burst held p99 at 32 ms with invariants intact; 50 scanners syncing 5,000 queued commands finished in 15.4 s with duplicates and conflicts handled correctly; 10,000 webhook deliveries across 100 endpoints kept ordering. The pick storm **missed** its 200 ms p99 target (284 ms with 500 SKUs, 437 ms with 50 SKUs); the write-up says the contention part is expected design behaviour and that the remaining median latency is unexplained and should be re-measured on a Linux VM.
+
+**Tech Stack:** Go, PostgreSQL, Redpanda (Kafka-compatible, franz-go), OpenTelemetry, Next.js 16, React 19, TypeScript, IndexedDB (service worker PWA), OpenAPI (openapi-fetch / openapi-typescript), Python, OR-tools CP-SAT, Caddy, Docker Compose, Prometheus, Grafana, Jaeger, Vitest, Playwright, mdBook, `rapid` (property-based testing)
+
+**Architecture:** One Go API over PostgreSQL (movement log, projected positions, transactional outbox) with a Next.js web tier in front that signs a forwarded user identity; supervisors use the console, operators use the scanner PWA. The outbox relays events at least once to Redpanda, and the delivery workers sign and POST them to registered endpoints. Background jobs schedule counts and reconcile receipts, and the slotting job runs separately in Python and writes proposals only.
+
+> **Note:** Honest framing: a demonstration platform with synthetic data. No real inventory, money, or couriers; remittance files are generated. Slotting savings are measured against the platform's own simulation. Sign-in is a stand-in (users in an environment variable), two-factor is not built, and the service worker is verified on localhost but not on a real host. Deployment is written and tested locally with a local certificate, but it is **not on a public URL yet**.
+
+---
+
+### 12. Route: *Real-Time Dispatch & Geospatial Systems*
+A real-time dispatch engine: it takes a stream of delivery orders and a set of moving couriers, and assigns each order to a courier within seconds without ever double-booking one. Orders are batched in short windows and solved as an assignment problem instead of first-come nearest-courier, with a live map, per-zone surge pricing, and a simulator that doubles as the demo and the load generator.
+
+**Links:** [Source](https://github.com/NichoHo/Route) *(live demo pending deployment)*
+
+**Overview:** Naive dispatch pulls two couriers across each other for two nearby orders and starves busy districts. Route collects orders for a short window (default 2 s), gathers the nearest candidate couriers from a live Redis GEO index, builds a cost matrix, and solves it with the Hungarian algorithm (greedy above a size threshold). Each winning pair goes through an offer lifecycle (offer, accept, decline, timeout, re-offer). A courier is claimed in Redis (`SET NX PX`) before an offer exists, and a partial unique index in PostgreSQL is the durable backstop, so double-booking is impossible even if the Redis side is wrong. Per-zone surge comes from a sliding supply and demand window over H3 hexagons. If Redis restarts empty, the server rebuilds the claims from PostgreSQL every 30 seconds.
+
+**Role: Full Stack Developer (solo build):** Designed and built the entire system end to end: the Go server (`routed`: gRPC ingest, spatial index, batched matcher, offer lifecycle, claims, surge, HTTP API, WebSocket feed), the simulator (`routesim`), the benchmark tool (`routebench`), the live map dashboard, the Compose stack with tracing and metrics, ten architecture decision records, the chaos and invariant tests, the load scenarios, and the security hardening.
+
+**Key Features:**
+- Batched matching: Hungarian-algorithm optimal assignment with a greedy fallback, and a permanent greedy-versus-batched distance comparison recorded for every batch, so the benefit is visible live instead of claimed
+- Two-tier claim protocol: Redis `SET NX PX` on the hot path, PostgreSQL partial unique index (`assignments(courier_id) WHERE completed_at IS NULL`) as the durable guarantee, plus automatic claim reconciliation after a Redis loss
+- Offer lifecycle with idempotent acceptance and a background sweep that expires offers and re-triggers stuck orders entirely from PostgreSQL state, so no in-process timer needs to survive a restart
+- gRPC courier ingest with per-courier HMAC session tokens; pings are deliberately droppable, and server time (not client time) orders them
+- Five-term scoring (pickup distance, order age, accept rate, zone demand, priority), every weight in meters and tunable by environment variable
+- Per-zone surge on H3 hexagons, rendered as a heatmap on a live MapLibre dashboard updated over WebSocket at 4 Hz
+- Simulator-first design: couriers random-walk with momentum, orders arrive as a Poisson process with hotspots, scenario profiles drive the demo and every load test
+- Observability: OpenTelemetry spans to Jaeger, Prometheus metrics (match latency, batch solve time by solver, claim conflicts, queue depth), and bearer-token auth, rate limits, CSP and other security headers on the dashboard
+
+**Invariant & correctness test suite:** about 110 Go tests, including assignment invariants (no courier holds two active assignments), matching invariants, surge invariants, ingest invariants, and chaos tests (Redis cut off at every step of a batch, 50 concurrent solvers, clock skew), plus an end-to-end scenario test. `make test` runs the whole gofmt, vet, build and test cycle in a container against throwaway PostgreSQL and Redis.
+
+**Load results (honest):** 14 of 17 targets met, 3 missed, and the missed ones are reported rather than hidden. No double-booking was observed in any run. Batching with a 2 s window cut mean pickup distance by 20.2% against solving each order on arrival (443 m to 354 m), at about 0.9 s of added median latency; a 4 s window reached 26%. At 1,000 couriers the match rate was 99.74% but p99 match latency was 5.15 s against a 3 s target. At 5,000 couriers and about 150,000 orders the system fell behind (76% matched, p99 110 s), and everything ran on one machine with the load generator, so the number says where this build saturates, not what a tuned deployment would do.
+
+**Tech Stack:** Go, gRPC, Protocol Buffers, Redis (GEO index, `SET NX PX` claims), PostgreSQL (pgx), Redpanda (Kafka-compatible, franz-go), H3 (h3-go), WebSocket (gorilla), MapLibre GL, vanilla JavaScript dashboard, OpenTelemetry, Jaeger, Prometheus, Grafana, k6, Docker, Docker Compose
+
+**Architecture:** `routed` is a single process: gRPC ingest feeds a Redis GEO index; orders enter a batcher that solves each window and claims couriers atomically; offers and assignments persist to PostgreSQL, with events going out through a transactional outbox to Redpanda; the HTTP API and the static dashboard are served from the same process, and the dashboard follows a WebSocket snapshot stream. `routesim` is the only courier client; `routebench` reads a run back from PostgreSQL and the metrics endpoint and checks it against the spec's targets.
+
+> **Note:** Honest framing: a simulation. Couriers are synthetic and move on a random walk, not on roads; distance is great-circle (haversine), not routed (OSRM or Valhalla is the named upgrade path); no money moves. Scoring weights are documented as guesses, not calibrated values. Single process by design (ADR 006). Not deployed; runs locally with `make up` and `make sim`.
+
+---
+
+### 13. Bedrock: *Container Security Tooling (Rust)*
+A command-line tool that closes the loop container scanners leave open: trace what an image's entrypoint actually touches under a workload, remove everything it never reached, verify the slimmer image still behaves the same, and sign the proof. One binary also does SBOM generation, vulnerability scanning, and attestation.
+
+**Links:** [Source](https://github.com/NichoHo/Bedrock) *(no hosted demo, since this is a CLI)*
+
+**Overview:** Scanners say what is wrong with an image, and minimal base images only help if you rebuild from them. `bedrock slim` runs the image under `ptrace`, replays a workload (for example an HTTP request file), removes every package and file that nothing used, builds a new OCI image, runs it with the same workload, and writes the result only if the answers match (same exit status, same HTTP status, same body digest). A failed verification exits non-zero and emits nothing. Around that core: `inspect`, `sbom` (SPDX 2.3 and CycloneDX 1.5 from dpkg, apk, rpm, npm, Python, Go and `cargo auditable` metadata), `db` and `scan` (an offline advisory snapshot built from OSV, Debian, Alpine and Red Hat feeds, with `--fail-on` and JSON/SARIF output), `attest` (signs an image and attaches SLSA provenance and an SBOM as OCI referrers), and `report` (Markdown, HTML, terminal, JSON, SARIF).
+
+**Role: Solo Developer:** Designed and built the entire tool end to end: image ingest (registries, OCI layouts, `docker save` archives), package database parsers including rewriting the SQLite rpm database, the SBOM and vulnerability matching engines, the ptrace reachability tracer and its sandbox, the pruner and OCI image assembler, the verify gate, signing and attestation, the reports, the 21-image corpus and its weekly CI run, the fuzz targets, the docs book, and the release engineering (CI, `cargo deny`, snap package, musl builds).
+
+**Key Features:**
+- Dynamic reachability trace with `ptrace` (Linux, x86-64 and arm64), inside a sandbox that isolates the filesystem and credentials, applies resource limits, and cuts off the network for plain timed workloads
+- Pruning at package granularity by default, with a reported trace-coverage figure, a mandatory-path keep list, and evidence for every removal
+- Verify gate: the pruned image must pass the same workload or nothing is written; reproducible output (running `slim` twice gives identical digests)
+- Offline vulnerability scanner that agrees with grype on every finding that comes from an advisory feed; each difference is documented in a scan comparison
+- SBOM generation across Debian, Alpine and RPM families, npm, Python, Go modules and `cargo auditable` Rust binaries
+- Image signing and SLSA provenance and SBOM attestations attached as OCI referrers; private registries work through Docker's own credential config, and Bedrock stores nothing
+- Versioned, stable machine output contracts (JSON, SARIF) and strict stdout purity so it composes in CI
+- CI slims and verifies Bedrock's own release image as a self-test
+
+**Corpus results:** On 21 public images, each with a workload, `bedrock slim` produced a verified image for all 21, from 1% to about 90% smaller (typically 60% or more for Debian and Python based images; for example `python:3.12-slim` 45.4 MB to 16.0 MB, `nginx:alpine` 25.1 to 5.1 MB, `golang:1.23-alpine` 74.5 to 7.6 MB). The corpus re-runs weekly against a fresh advisory snapshot (about 358,000 advisories on the last recorded run).
+
+**Test suite:** about 170 Rust tests, with unit, property-based (`proptest`) and integration coverage; build-breaking invariants (the verify gate must fail and name a deliberately removed reached file, output must be reproducible, every removal must carry a documented reason, nothing is emitted after a failed verify, stdout must parse as pure JSON); a cargo-fuzz crate for untrusted input; `cargo fmt`, `clippy -D warnings` and `cargo deny` in CI; and a CI run as root so the `ptrace` tests execute.
+
+**Tech Stack:** Rust (clap, serde, reqwest with rustls, rusqlite, goblin for ELF parsing, p256, flate2/tar), `ptrace`, OCI image format, SPDX 2.3, CycloneDX 1.5, SLSA provenance, SARIF, OSV and distro advisory feeds, cargo-fuzz, cargo-deny, mdBook, GitHub Actions, Docker, snap, musl static builds
+
+**Architecture:** A single Rust crate with a staged pipeline: ingest, inventory, SBOM, vulnerability match, trace, prune, verify, attest, report. Package identity is a PURL throughout, outputs use standard formats (OCI layout, SPDX, CycloneDX, SARIF, in-toto/SLSA), and `report` re-renders a saved report without repeating the expensive trace.
+
+> **Note:** Honest framing: dynamic tracing is incomplete by construction. Code the workload does not run is not seen, so a pass proves the workload still works, not that the image is safe to ship; `slim` is for reducing an image you must keep, not a replacement for a maintained minimal base. `trace` and `slim` need Linux (macOS and Windows users run them in a Linux container). Keyless signing is not implemented (`attest` uses a key you provide), and `scan` matches package feeds only, so it misses what grype finds by recognising a binary such as the CPython interpreter. The tool has not been released as a package yet.
+
+---
+
+### 14. gig-signal: *Job-Source Ingestion, Scoring & Alerting Pipeline*
+A private web app and background jobs that watch allowed job sources, normalise every posting, score it for fit, and alert the owner on Telegram. Strong matches arrive within one collection cycle. The rest go into a morning and evening digest. The owner reviews drafts and sends every reply by hand.
+
+**Links:** [Live](https://gig-signal.vercel.app/) *(sign-in limited to allowed GitHub accounts)* · Source: private repo, code on request
+
+**Overview:** Job and gig posts are scattered across feeds, boards, social posts and email alerts, and most are noise or scams. gig-signal collects from about a dozen sources (Hacker News, RemoteOK, We Work Remotely, Jobicy, Himalayas, Bluesky, Mastodon, email alerts over IMAP, Telegram channel previews), each through the method its terms allow, and runs every item through one pipeline: clean, enrich, scam check, score, dedupe, save. A collector run holds a lock, runs due sources in parallel with per-source timeouts and backoff, and disables a source after repeated failures with an alert instead of failing silently. Scoring is a transparent 0 to 100 rule set whose breakdown is stored with each gig, so a score can always be explained.
+
+**Role: Full Stack Developer (solo build):** Designed and built the whole system: the source adapters, the enrichment and scoring core, the Postgres schema and migrations, the Next.js dashboard, the Telegram bot and webhook, the review API, the maintenance jobs, CI, and the security checklist.
+
+**Key Features:**
+- Source adapters behind one contract, each limited to the access method its terms allow (API, RSS, email, public preview), with a descriptive User-Agent, rate-limit backoff, and per-source health tracking
+- Enrichment as pure functions: language, employment type, remote scope, time-zone limits, skills, budget parsing (USD and IDR formats, ranges, periods) and contact extraction, each returning the evidence it used
+- Rule-based scoring with a stored per-gig breakdown and owner-tunable weights, plus hard-skip rules (region-locked, full-time, internship, unpaid) that keep the gig visible in a Skipped view so filters can be audited
+- Scam detection from weighted patterns, with a plain-language reason shown for every flag
+- Cross-source dedupe by canonical URL (tracking parameters stripped, known job URLs reduced to their ID) and a content hash, so the same gig is never alerted twice
+- Collector built to survive failure: database lock, cadence gating, failure counters, auto-disable after repeated failures, and a separate GitHub Actions watchdog that alerts if collection stalls
+- Telegram bot with instant alerts, twice-daily digests, quiet hours and a webhook with a secret
+- Review API (bearer token, rate limited) that lets Claude Code, run on the owner's own plan, pull a queue of shortlisted gigs and push back reply drafts. The app itself never holds a Claude credential, and a test fails if one appears in the repo
+- Nightly maintenance: archiving, retention limits, raw-text clearing and storage alerts, sized to fit free-tier limits
+- Dashboard with inbox table, pipeline board, gig page with a reply editor, source health and reports
+
+**Invariant & correctness test suite:** Vitest unit and database tests for enrichment, scoring, dedupe, scam rules, collector and maintenance; guardrail tests (no Claude credentials in the repo, no emoji in output, security rules); Playwright end-to-end flows; GitHub Actions CI running lint, typecheck and tests against Postgres 16.
+
+**Tech Stack:** Next.js 16, React 19, TypeScript, Tailwind CSS 4, Drizzle ORM, PostgreSQL (Supabase), Supabase Cron (pg_cron, pg_net), next-auth (GitHub OAuth, allowlisted logins), Telegram Bot API, imapflow, Vitest, Playwright, GitHub Actions, Vercel, zod, Recharts
+
+**Architecture:** Supabase Cron calls bearer-protected routes in the Next.js app every 10 minutes. The collector runs due adapters, pushes each candidate through normalise, enrich, scam check, score and dedupe in one transaction, then hands new gigs to a notification policy that decides between instant alert and digest. A separate review API serves a queue to Claude Code and accepts drafts. A daily GitHub Actions watchdog checks a health endpoint independently of the scheduler.
+
+> **Note:** Honest framing: a personal tool built for one owner, deployed on Vercel free tier with sign-in limited to allowlisted GitHub accounts, so it is not publicly browsable. No usage, match-rate or response-rate figures are recorded, so none should be claimed. Gated sources (Threads, Freelancer.com, X) are built but off and have not run against a real account. Scoring weights are tuned by hand, not learned. Drafts are suggestions only, and the owner sends every message.
+
+---
+
+### 15. Spike: *Media Pipeline & LLM-Judged Clip Selection*
+A self-hosted pipeline that turns long videos and Twitch VODs into finished 9:16 shorts. It downloads the source, finds candidate moments from audio, chat, crowd and transcript signals, has an LLM judge and rank them, then cuts, reframes with face tracking, captions word by word, normalises loudness, and hands back clips for a human to review.
+
+**Links:** Source: private repo, code on request *(local tool, not hosted)*
+
+**Overview:** Clipping a multi-hour stream by hand is slow, and most paid clippers ignore the best signal a live stream has, the chat. Spike runs a staged worker (fetch, audio analysis, chat replay, transcription, signal fusion, moment selection, section cutting, render) one job at a time on a single PC with a $0 default budget. Moment selection combines signal peaks with an LLM judge pool: several Gemini workers run in parallel under a rate-limit pacer, and a Claude Haiku worker covers while Gemini is down. Rendering is done with FFmpeg: dynamic face-tracking crop, word-by-word karaoke captions, punch-in zoom, EBU R128 loudness at -14 LUFS, and a thumbnail. A review UI lets a team member approve, reject with a reason, trim and re-render, and every verdict is stored as a label so the judge can be shown good and bad examples later. About 96,000 lines of code, tests and early experiments included.
+
+**Role: Full Stack Developer (solo build, for my team):** Designed and built the pipeline stages, the judge pool and pacing, the face-tracking and caption renderer, the FastAPI review app, the label store, the evaluation harness, the worker and watcher, and the pytest suite.
+
+**Key Features:**
+- Staged pipeline with one worker and one job at a time, built for a single small PC: audio is fetched first and video only for chosen sections
+- Multi-signal moment detection: audio loudness and sound-event classification (YAMNet), chat replay activity with emote handling, transcript chunk proposals from Whisper (faster-whisper), fused into ranked candidates with a score and a stated reason
+- LLM judge pool: parallel Gemini workers behind a per-minute and per-day budget pacer that learns the limit from the first 429, with a Claude fallback worker (call-capped per day) when Gemini is unavailable
+- Face-tracked 9:16 reframing: MediaPipe face detection sampled at 4 fps, area-based face selection and exponential smoothing, driving FFmpeg crop commands without piping frames through Python; plus split, center and letterbox layouts
+- ASS karaoke captions generated word by word, with platform-safe margins, escaping for control characters and a hook-title overlay
+- Label store: reject reasons and approvals saved as snapshots with no foreign keys, so a verdict survives deleting its video
+- Evaluation harness with recall at 10 against a chat baseline, and a snapshot script that checks refactors by running a fixed fake judge so no LLM calls are needed
+- Treats transcripts, chat logs and video titles as untrusted data, never as instructions
+
+**Invariant & correctness test suite:** pytest suite covering the pipeline stages, captions and face-track smoothing, the label store, the judge pool and the budget pacer. The tests run on a copy of the database. Found and fixed a Windows-specific bug where pytest's file-descriptor capture let a native MediaPipe log write land inside the SQLite file; the fix is `--capture=sys`.
+
+**Tech Stack:** Python, FastAPI, htmx, SQLite, FFmpeg, faster-whisper (Whisper large-v3-turbo), MediaPipe, YAMNet, yt-dlp, Gemini API (google-genai), Claude CLI, Discord webhooks, pytest
+
+**Architecture:** A web app (FastAPI) and a worker share a SQLite database. A watcher polls followed sources and queues new VODs. The worker runs the stages in order and writes media to disk. The app serves the review screens, re-render requests and settings. Notifications go out through a Discord webhook.
+
+> **Note:** Honest framing: a working tool whose clip quality is still being improved, not a finished product. On one reviewed run (a 2.8 hour stream, 6 clips) most clips were rated weak, and a code review of that run found a dead audio-loudness signal and a flat LLM score; fixes were planned afterwards. On one VOD, recall at 10 matched the chat-only baseline (0.20 each), and the notes say one VOD is noise, so no accuracy figure should be claimed. Tested on English, Indonesian, Hindi and Arabic-English streams, not verified as supporting those languages. Runs locally with no hosted demo. No user, revenue or clip-performance figures are recorded.
 
 ---
 
@@ -516,4 +687,6 @@ Supported orphaned children by facilitating social activities and engaging the c
 - **Update (2026-10-06):** Updated NVIDIA certification title to "Building Conversational AI Applications" across the web portfolio and master portfolio.
 - **Update (2026-10-07):** Replaced the Tally (#6) and Vault (#7) entries with a single Agora entry (#6), since Tally was merged into Vault and the combined project was renamed Agora. Later projects renumbered. Web portfolio cards and detail page updated; Agora thumbnail is a placeholder pending a new one.
 - **Update (2026-10-07):** Filled in the SIRCLO entry with the Project Portfolio Dashboard (PPD), sourced from the internship daily logbook, the PPD technical spec (v0.30, co-authored with Muhammad Nauffal Ramdhani), and the repo (67 of 129 commits). Internal company tool: no links, URLs, or infrastructure details should go in public materials. Newly surfaced skills: Drizzle ORM, Auth.js, GitHub GraphQL API and webhooks, Caddy, Vitest, Nodemailer.
+- **Update (2026-11-17):** Added Featured Projects #11 (Crossdock), #12 (Route) and #13 (Bedrock), sourced directly from each local repo's README, spec, load-test results and docs (not from the live site). None is deployed. Repo URLs (`github.com/NichoHo/Crossdock`, `/Route`, `/Bedrock`) confirmed correct by you. Load results are reported as measured, including the targets each project missed (Crossdock pick-storm p99; Route baseline p99 and two of the 5,000-courier throughput targets), so quote them with that context. Newly surfaced skills: Rust, Redis (GEO index, `SET NX PX` claims), gRPC and Protocol Buffers (also from Route), H3 geospatial indexing, Hungarian-algorithm assignment, OR-tools CP-SAT, Prometheus, Grafana, Jaeger, OpenTelemetry, k6, ptrace-based tracing, OCI image internals, SBOM/SLSA/SARIF supply-chain formats, cargo-fuzz and cargo-deny, offline-first PWA design, HMAC-signed webhooks. Overlaps with Agora and Switch on Go, PostgreSQL, Redpanda, transactional outbox, idempotency and double-entry design, so a tailored resume should not double-count those.
+- **Update (2026-11-17):** Per your confirmation, Asia Trading Export, Hammouda Charcoal and Maravellante are Nexus Software Agency projects. Added Asia Trading Export and Hammouda Charcoal as deep dives under the Nexus role, sourced from the portfolio site's project pages (`app/projects/*/page.tsx`), and noted Maravellante's Nexus context. Repos `asia-trading-export`, `coco-hamooda` and `nexus-agency` are public; `maravellante` is private. Live-site checks on 2026-11-17: asiatradingexport.com and nexdevsoftware.com load; hammoudacharcoal.com failed its TLS handshake in two different clients, so don't link it until it is fixed. Newly surfaced skills: D3.js, TopoJSON.
 - **Update (2026-10-07):** Localist moved to real Malaysian data (about 5,800 listings from Foursquare Open Source Places), with a redesigned billing page, a fixed Stripe Checkout redirect bug, a fix for double billing when switching plans, and all project screenshots retaken in dark mode. Test count is now 60.
